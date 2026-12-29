@@ -30,7 +30,7 @@ My name is Niko and I make small code projects in my free time. Feel free to che
 
 ### Writing
 
-I occasionally write about programming, self-hosting, music, and other stuff I like over at **[nikoware.com](https://blog.nikoware.com)**. Here's the latest blog post:
+I occasionally write about programming, self-hosting, music, and other stuff I like over at **[blog.nikoware.com](https://blog.nikoware.com)**. Here's the latest blog post:
 
 <!-- BLOG-POST-LIST:START --><a href="$itemUrl" target="_blank" style="text-decoration: none; color: inherit;">
   <table width="100%" style="border-collapse: collapse; border: 1px solid #30363d; border-radius: 8px; overflow: hidden; background-color: #0d1117; margin: 10px 0;">
@@ -50,7 +50,7 @@ I occasionally write about programming, self-hosting, music, and other stuff I l
 ---
 
 <p align="center">
-  <a href="https://blog.nikoware.com">
+  <a href="https://nikoware.com">
     <img src="https://img.shields.io/badge/-nikoware.com-181818?style=flat&logo=firefox&logoColor=white" alt="Blog" />
   </a>
 
