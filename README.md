@@ -21,7 +21,7 @@ My name is Niko and I make small code projects in my free time. Feel free to che
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=nikooozzz&repo=gdstyle-action&theme=dark_github_repocard" width="48%" />
   </a>
   <a href="https://github.com/nikooozzz/scented-candles-mod">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=nikooozzz&repo=scented-candles-mod&theme=dark_github_repocard" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=nikooozzz&repo=miniflux-integrations&theme=dark_github_repocard" width="48%" />
   </a>
 </p>
 <p align="center">
